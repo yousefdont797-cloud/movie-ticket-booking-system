@@ -37,3 +37,21 @@ ________________________________________________________________________________
 PURPOSE OF THE PROGRAM
 
 The purpose of the Movie Ticket Booking System is to create a simple program that allows users to book movie tickets easily. It helps users enter movie and customer information, select the number of tickets, and calculate the total price with or without a discount.
+_______________________________________________________________________________________________________________________________________________________________________________
+EXPECTED OUTPUT
+
+if the code was right and working the output should look like this
+
+<img width="402" height="482" alt="image" src="https://github.com/user-attachments/assets/87e6ebe3-6f21-4b96-8ec9-c5b73aebde8b" />
+
+we can see here that it is asking for:
+
+1-the movie name
+
+2-the customer name
+
+3-the ticket price
+
+4-the number of tickets
+
+and this is the whole purpose of the code
