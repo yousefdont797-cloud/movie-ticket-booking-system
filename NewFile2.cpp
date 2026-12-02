@@ -83,15 +83,12 @@ int main() {
     cout << "Enter Number of Tickets: ";
     cin >> tickets;
 
-    // Creating an Object
     Booking booking(movie, price, customer, tickets);
 
-    // Polymorphism using Base Class Pointer
     Movie* ptr = &booking;
 
     ptr->displayMovie();
 
-    // Function Overloading Example
     cout << "\nTotal with $5 discount: $"
          << booking.calculatePrice(tickets, 5) << endl;
 
