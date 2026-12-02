@@ -54,4 +54,6 @@ we can see here that it is asking for:
 
 4-the number of tickets
 
+5-and in the end count the discount
+
 and this is the whole purpose of the code
